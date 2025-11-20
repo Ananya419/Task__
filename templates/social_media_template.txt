@@ -1,0 +1,38 @@
+SOCIAL MEDIA POST TEMPLATES
+============================
+
+TWITTER/X POST:
+---------------
+Just watched "{{ title }}" by {{ author }}
+
+Key takeaways:
+{{ key_points_short }}
+
+{{ video_url }}
+
+#VideoSummary #Learning
+
+LINKEDIN POST:
+--------------
+I just finished watching "{{ title }}" by {{ author }}, and here are my key takeaways:
+
+{{ key_points }}
+
+{{ action_items }}
+
+What are your thoughts on this topic?
+
+{{ video_url }}
+
+INSTAGRAM CAPTION:
+------------------
+{{ title }} - Summary
+
+{{ author }} shares insights on:
+{{ key_points_short }}
+
+Swipe for full summary!
+
+{{ video_url }}
+
+#learning #education #videosummary

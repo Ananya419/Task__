@@ -1,0 +1,22 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+google-generativeai>=0.3.0
+
+# YouTube transcript and video processing
+youtube-transcript-api>=0.6.0
+pytube>=15.0.0
+
+# Output generation
+fpdf2>=2.7.0
+markdown>=3.5.0
+jinja2>=3.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+validators>=0.22.0
+
+# Optional dependencies for advanced features
+pydub>=0.25.0  # For audio processing
+reportlab>=4.0.0  # Alternative PDF generation
